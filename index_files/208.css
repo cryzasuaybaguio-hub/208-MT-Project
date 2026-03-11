@@ -1,0 +1,261 @@
+/* css Zen Garden submission - 'Sakura', by Tatsuya Uchida, http://www.re-bloom.com/ */
+/* css released under Creative Commons License - http://creativecommons.org/licenses/by-nc-sa/1.0/  */
+/* All associated graphics copyright 2006, Tatsuya Uchida */
+
+
+/* IMPORTANT */
+/* This design is not a template. You may not reproduce it elsewhere without the 
+   designer's written permission. However, feel free to study the CSS and use 
+   techniques you learn from it elsewhere. */
+
+
+/* /////////////// basic elements /////////////// */
+
+body {
+margin:0;
+padding:0;
+font:75%/1.4 verdana,Helvetica,sans-serif;
+background-image:url(https://images5.alphacoders.com/103/thumb-1920-1032724.jpg);
+text-align:center;
+}
+
+/*h1,h2 {
+display:none;https
+}*/
+
+h3 {
+color:rgb(221, 208, 218);
+height:auto;
+padding:0;
+
+text-indent: 0;
+white-space: normal;
+
+overflow: visible;
+}
+
+.intro h1 {
+	color: #ca0377;
+	text-align: center;
+	font-size: 60px;
+}
+.intro h2 {
+	color:#f508a6;
+	text-align: center;
+	font-size: 30px;
+}
+p {margin:0;padding:0;}
+
+abbr {
+border: none;
+}
+
+a {
+color:#D9189F;
+background-color:#ffffff;
+text-decoration:underline;
+}
+
+a:hover, a:hover {
+color:#c2098a;
+background-color:#a80b0b;
+}
+
+
+/* ////////////// layout ///////////////// */
+
+.page-wrapper {
+width:772px;
+margin:0 auto;
+padding:0 13px;
+position:relative;
+background:url(https://thumbs.dreamstime.com/b/pink-cherry-blossoms-gently-fall-air-creating-serene-graceful-atmosphere-dark-background-highlights-beauty-365082645.jpg) repeat-x #dfdfdf;
+border-left:1px solid #6d0909;
+border-right:1px solid #790606;
+color:#0a0a0a;
+text-align:left;
+}
+
+header {
+width:772px;
+height:178px;
+background:url(https://images.stockcake.com/public/f/c/9/fc90a0e3-e52f-4370-8465-9ca438d741cb_large/cherry-blossom-dreams-stockcake.jpg);
+}
+
+.summary, .preamble, .explanation, .participation, .benefits, .requirements {
+width:546px;
+background-color:#080808;
+background-repeat:repeat-y;
+margin:0 0 2px 226px;
+color:#131111;
+display:block;padding:0;
+}
+
+footer {
+width:539px;
+margin:5px 0 0 226px;
+text-align:right;
+padding:3px 14px 43px 0;
+}
+
+.sidebar {
+position:absolute;
+top:179px;
+left:20px;
+width:207px;
+}
+
+.design-selection, .design-archives, .zen-resources {
+margin:0 0 2px 0;
+}
+
+.summary p, .explanation p, .benefits p {
+padding:0 15px 10px 77px;
+}
+
+.preamble p, .participation p, .requirements p {
+padding:0 85px 10px 17px;
+}
+
+.requirements p:nth-child(6) {
+padding:0 85px 10px 17px;
+}
+
+.sidebar li {
+list-style:none;
+padding:6px 0 10px 0;
+background:url(https://i.pinimg.com/736x/0a/c9/16/0ac916d22c45e744e2ae1fdfb2cf3f63.jpg) bottom repeat-x;
+}
+
+.sidebar li a {
+padding-left:9px;
+background:url(https://img.freepik.com/free-vector/floral-with-cherry-blossoms-full-bloom-pink_8130-710.jpg) left center no-repeat;
+text-decoration: none;
+}
+
+.sidebar li a:hover {
+text-decoration:underline;
+}
+
+.summary p:first-child {
+padding-top:16px;
+background:
+	url(https://cdn.wallpapersafari.com/74/34/Ry1xdX.jpg) top no-repeat,
+	url(https://cdn.wallpapersafari.com/74/34/Ry1xdX.jpg) right repeat-y;
+}
+
+.summary p:last-child {
+padding-bottom:20px;
+background:
+	url(https://cdn.wallpapersafari.com/74/34/Ry1xdX.jpg) bottom no-repeat,
+	url(https://cdn.wallpapersafari.com/74/34/Ry1xdX.jpg) right repeat-y;
+}
+
+.design-selection li a {
+display:block;
+font-weight:bold;
+background-position:0 0.6em;
+}
+
+.design-selection a.designer-name {
+display:inline;
+color:#0f0e0e;
+padding:0;
+background:none;
+background-color: pink;
+}
+
+footer a{
+text-decoration:none;
+color:#0f0202;
+background-color:#dfdfdf;
+border:1px solid #bdbdbd;
+padding:3px 3px;
+height:100%;
+}
+
+footer a:hover{
+background-color:#ebebeb;
+color:#777777;
+}
+
+.extra1, .extra2, .extra3, .extra4, .extra5, .extra6{display:none;}
+
+
+/* ///////////// background image ////////////// */
+
+.summary p:first-child {
+padding-top:10px;
+position: relative;
+background:url(https://wallpapers-clan.com/wp-content/uploads/2025/05/sakura-bloom-delicate-pink-cherry-blossoms-soft-desktop-wallpaper-cover.jpg) top no-repeat;
+}
+
+.summary p:last-child {
+padding-bottom:20px;
+}
+
+/* right image */
+.summary p, .explanation p , .benefits p {
+background:url(https://t4.ftcdn.net/jpg/06/44/53/87/360_F_644538701_rNdyFE54hkPQSjzp8GQKP58YOjOwHRFa.jpg) right repeat-y;
+}
+.design-selection, .design-archives, .zen-resources {
+background:url(https://cdn.wallpapersafari.com/74/34/Ry1xdX.jpg) repeat-y;
+}
+
+/* side image */
+.summary {background-image:url(https://img.freepik.com/free-vector/floral-with-cherry-blossoms-full-bloom-pink_8130-710.jpg);background-position:left bottom;}
+.preamble {background-image:url(https://wallpapers.com/images/hd/cherry-blossom-background-tod3snm3v1tntuda.jpg);background-position:right bottom;}
+.explanation {background-image:url(https://wallpapers.com/images/hd/cherry-blossom-background-tod3snm3v1tntuda.jpg);background-position:left bottom;}
+.participation {background-image:url(https://wallpapers.com/images/hd/cherry-blossom-background-tod3snm3v1tntuda.jpg);background-position:right bottom;}
+.benefits {background-image:url(https://wallpapers.com/images/hd/cherry-blossom-background-tod3snm3v1tntuda.jpg);background-position:left bottom;}
+.requirements {background-image:url(https://wallpapers.com/images/hd/cherry-blossom-background-tod3snm3v1tntuda.jpg);background-position:right bottom;}
+
+.preamble p:last-child, .main p:last-child {
+	padding-bottom: 25px;
+}
+
+/* h3 image */
+.preamble h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.explanation h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.participation h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.benefits h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.requirements h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.design-selection h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.design-archives h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+.zen-resources h3 {background:url(https://t4.ftcdn.net/jpg/06/85/94/61/360_F_685946177_KnGJBCJOnfqOsdDOkUFPjE8LGUbnV1xq.jpg) no-repeat;}
+
+/* bottom image */
+.summary p:last-child, .preamble p:nth-child(4), .explanation p:nth-child(3), .participation p:nth-child(4), .benefits p:nth-child(2), .requirements p:nth-child(6) {
+position: relative;
+padding-bottom: 20px;
+}
+
+.summary p:first-child:before {
+content: ' ';
+display: block;
+position: absolute;
+top: 2px; 
+line-height: 0;
+width:20px;
+background:url(https://static.vecteezy.com/system/resources/previews/068/760/997/non_2x/delicate-pink-cherry-blossoms-on-dark-background-vector.jpg) right repeat-y;
+}
+.summary p:last-child:after, .preamble p:nth-child(4):after, .explanation p:nth-child(3):after, .participation p:nth-child(4):after, .benefits p:nth-child(2):after, .requirements p:nth-child(6):after {
+content: ' ';
+display: block;
+position: absolute;
+bottom: 0;
+left: 0;
+right: 0;
+height:20px;
+
+background:url(https://img.freepik.com/free-vector/detailed-hand-painted-pink-watercolour-background_1048-17039.jpg?semt=ais_hybrid&w=740&q=80) bottom no-repeat;
+width: 100%;
+height: 20px;
+margin-top: -20px;
+}
+
+.design-selection ul, .design-archives ul, .zen-resources ul{
+margin:0;
+padding:0 25px 20px 17px;
+background:url(https://img.freepik.com/free-vector/detailed-hand-painted-pink-watercolour-background_1048-17039.jpg?semt=ais_hybrid&w=740&q=80) bottom no-repeat;
+}
